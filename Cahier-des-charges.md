@@ -18,3 +18,5 @@ Jeu en deux dimensions style “Runner” dans lequel on déplace un personnage.
 1. Améliorer les graphismes, ajoutés des nouveaux éléments de décor.
 1. Plusieurs animations concernant le déplacement ( le personnage peut marcher ou courir)
 1. Ajout de contenu sonore
+
+## Maquette
