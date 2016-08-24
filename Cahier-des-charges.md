@@ -9,7 +9,7 @@ Jeu en deux dimensions style “Runner” dans lequel on déplace un personnage.
 1. Afficher seulement d’une zone autour du personnage, le niveau n’est pas entièrement visible.
 1. Interface jeu/fin de jeu (HUD et menu de jeu)
 
-## Objectifs secondaires / optionnnels
+## Objectifs secondaires / optionnels
 1. Menu pour choisir le niveau que l’on veut atteindre.
 1. Animer le personnage avec des sprites ( déplacement dynamique, les différentes partie du corps du personnage ne sont pas des images fixes).
 1. Afficher une carte du niveau en cours avec la position du joueur ( à voir )
